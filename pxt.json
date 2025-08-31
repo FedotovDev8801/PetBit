@@ -4,7 +4,19 @@
     "dependencies": {
         "core": "*",
         "radio": "*",
-        "microphone": "*"
+        "microphone": "*",
+        "radio-broadcast": "*",
+        "audio-recording": "*",
+        "datalogger": "*",
+        "maqueen": "github:dfrobot/pxt-maqueen#v1.7.16",
+        "pxt-katakana": "github:mbitfun/pxt-katakana#v1.0.16",
+        "linebeacon": "github:pizayanz/pxt-linebeacon#v0.0.14",
+        "hebrew": "github:shahart/heb-microbit#v1.0.11",
+        "microbit-pxt-clicks": "github:bsiever/microbit-pxt-clicks#v0.2.2",
+        "power": "github:microbit-foundation/pxt-microbit-v2-power#v0.2.7",
+        "pxt-morse": "github:bsiever/pxt-morse#v2.0.1",
+        "Sound Level in decibels (dB)": "github:microbit-foundation/pxt-sound-level-db#v0.1.13",
+        "pxt-wifi": "github:solderedelectronics/pxt-wifi#v1.1.0"
     },
     "files": [
         "main.blocks",
